@@ -1,0 +1,7 @@
+pandas
+sqlalchemy
+duckdb
+matplotlib
+seaborn
+pyarrow
+jupyter
