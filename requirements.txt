@@ -1,7 +1,7 @@
-pandas
-sqlalchemy
 duckdb
+pandas
+pyarrow
 matplotlib
 seaborn
-pyarrow
 jupyter
+ipykernel
